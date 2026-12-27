@@ -141,7 +141,7 @@ function bdC()
 	//document.write("<p align=\"center\">我是WPS测试体验团成员，拥有使用不公开发行的WPS实验室版权利</p>\r\n");
 	document.write("<p align=\"center\">技术交流： <a target=\"_blank\" href=\"mailto:ypr@yprnet.com\">ypr@yprnet.com</a>、<a target=\"_blank\" href=\"mailto:ypr@yuanpeirong.com\">ypr@yuanpeirong.com</a></p>\r\n");
 	
-	document.write("<p align=\"center\">版权所有 &copy; 2010-2026 <a title=\"访问天远网站\" href=\"https://www.yprnet.com/\" rel=\"noopener noreferrer\">YuanPeirong TianYuan</a> All Rights Reserved. Powered By <a title=\"访问天远网站\" href=\"https://www.yprnet.com/\" rel=\"noopener noreferrer\">天远</a></p>\r\n<p align=\"center\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://beian.miit.gov.cn\">浙ICP备15010776号-3</a>&nbsp;&nbsp;<img border=\"0\" src=\"images/gonganbeian.png\" width=\"14.4\" height=\"16\" alt=\"公安备案\">&nbsp;<a href=\"https://beian.mps.gov.cn/#/query/webSearch?code=33028302000779\" rel=\"noreferrer\" target=\"_blank\">浙公网安备33028302000779号</a></p>");
+	document.write("<p align=\"center\">版权所有 &copy; 2010-2027 <a title=\"访问天远网站\" href=\"https://www.yprnet.com/\" rel=\"noopener noreferrer\">YuanPeirong TianYuan</a> All Rights Reserved. Powered By <a title=\"访问天远网站\" href=\"https://www.yprnet.com/\" rel=\"noopener noreferrer\">天远</a></p>\r\n<p align=\"center\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://beian.miit.gov.cn\">浙ICP备15010776号-3</a>&nbsp;&nbsp;<img border=\"0\" src=\"images/gonganbeian.png\" width=\"14.4\" height=\"16\" alt=\"公安备案\">&nbsp;<a href=\"https://beian.mps.gov.cn/#/query/webSearch?code=33028302000779\" rel=\"noreferrer\" target=\"_blank\">浙公网安备33028302000779号</a></p>");
 	
 	document.write("</div>\r\n");
 	document.write("</div>\r\n");
